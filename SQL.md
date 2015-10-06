@@ -86,3 +86,23 @@ and if u want more % just change number 1.15 if 25% = 1.25 etc
     UPDATE `Item_template` SET stat_value9 = (stat_value9 * 1.15) WHERE entry LIKE 'ID';
     UPDATE `Item_template` SET stat_value10 = (stat_value10 * 1.15) WHERE entry LIKE 'ID';
 
+Copy an existing DisplayID
+
+    SET @myItem = '96000'; /* entry of your item */
+    SET @copyItem = 'Hearthstone'; /* name of item to copy */
+
+    SET @myValue = (SELECT displayid FROM item_template WHERE NAME LIKE @copyItem);
+    UPDATE item_template
+    SET displayid=@myValue
+    WHERE entry=@myItem;
+
+Make an simple NPC
+
+    SET @Entry :=50003;
+    SET @ModelID :=27436;
+    SET @Name :='Name Here';
+    SET @Subname :='Subname Here';
+    SET @NPCFLAG :=2; -- 1 is gossip / scripted npc's, 4224 is vendor
+    DELETE FROM `creature_template` WHERE `entry`=@Entry;
+    INSERT INTO `creature_template` (`entry`, `difficulty_entry_1`, `difficulty_entry_2`, `difficulty_entry_3`, `KillCredit1`, `KillCredit2`, `modelid1`, `modelid2`, `modelid3`, `modelid4`, `name`, `subname`, `IconName`, `gossip_menu_id`, `minlevel`, `maxlevel`, `exp`, `faction_A`, `faction_H`, `npcflag`, `speed_walk`, `speed_run`, `scale`, `rank`, `mindmg`, `maxdmg`, `dmgschool`, `attackpower`, `dmg_multiplier`, `baseattacktime`, `rangeattacktime`, `unit_class`, `unit_flags`, `unit_flags2`, `dynamicflags`, `family`, `trainer_type`, `trainer_spell`, `trainer_class`, `trainer_race`, `minrangedmg`, `maxrangedmg`, `rangedattackpower`, `type`, `type_flags`, `lootid`, `pickpocketloot`, `skinloot`, `resistance1`, `resistance2`, `resistance3`, `resistance4`, `resistance5`, `resistance6`, `spell1`, `spell2`, `spell3`, `spell4`, `spell5`, `spell6`, `spell7`, `spell8`, `PetSpellDataId`, `VehicleId`, `mingold`, `maxgold`, `AIName`, `MovementType`, `InhabitType`, `HoverHeight`, `Health_mod`, `Mana_mod`, `Armor_mod`, `RacialLeader`, `questItem1`, `questItem2`, `questItem3`, `questItem4`, `questItem5`, `questItem6`, `movementId`, `RegenHealth`, `mechanic_immune_mask`, `flags_extra`, `ScriptName`, `WDBVerified`) VALUES
+    (@Entry, 0, 0, 0, 0, 0, @ModelID, 0, 0, 0, @Name, @Subname, '', 0, 80, 80, 2, 35, 35, @NPCFLAG, 1, 1.14286, 1, 3, 10, 10, 0, 0, 1, 1000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, '', 0, 3, 1, 10000, 0, 100, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, '', 1);

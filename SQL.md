@@ -42,3 +42,16 @@ Set minimal and maximal damage on an item
 
     UPDATE `Item_template` SET dmg_min1 = Min DMG WHERE `Name` LIKE '%Name on item here%';
     UPDATE `Item_template` SET dmg_max1 = Max DMG WHERE `Name` LIKE '%Name on item here%';
+
+Set Allowable Class to an item
+
+    UPDATE `Item_template` SET AllowableClass = Class id here WHERE `entry` LIKE '%Entry id on item  here%';
+
+Change a certain part of an name of an item
+
+CONCAT merges strings together
+SUBSTRING gets a part of a string, in this case the name of the item (example: the Claymore part)
+LENGTH calculates the length of the string. I used it there so you can change the string to take away from the beginning of the name.
+So, "Relentless " is erased and "Starter " is placed in it's place for all items with name like "Relentless Gladiator's "..
+
+    UPDATE item_template SET name = CONCAT("Starter ", SUBSTRING(name, LENGTH("Relentless ")+1)) WHERE name like "Relentless Gladiator's %";

@@ -8,23 +8,23 @@ Play sound on quest accept
     INSERT INTO `quest_start_scripts` VALUES (@Start, 1, 16, @Sound, 1, 0, 0, 0, 0, 0);
     UPDATE `quest_template` SET startscript=@Start WHERE id=@Quest;    
 
-### Remove the "Level 80" Mail
+Remove the "Level 80" Mail
 
     DELETE FROM `achievement_reward` WHERE `entry` = "13";
 
-### Remove all spellcosts in trainers and remove all itemcosts in vendors.
+Remove all spellcosts in trainers and remove all itemcosts in vendors.
 
     UPDATE `npc_trainer` SET `spellcost` = 0
     UPDATE `item_template` SET `buycost` = 0
 
-### Disable a spell in a certain zone
+Disable a spell in a certain zone
 
     SET @entry :=1234;  -- Replace with the Spell ID.
     SET @params_1 :=5555; -- Replace with the Zone ID.
     SET @comment :=Spell Disable; -- Replace with any comment.
     INSERT INTO `disables` VALUES (3, @entry, 49, 0, @params_1, @comment);
 
-### Set starting zone for all races/classes
+Set starting zone for all races/classes
 
     SET @map :=1234;  -- Replace with the Map ID.
     SET @zone :=1234; -- Replace with the Zone ID.
@@ -34,4 +34,11 @@ Play sound on quest accept
     SET @orientation :=1234; -- Replace with Orientation.
     UPDATE `playercreateinfo` SET map=@map AND zone=@zone AND position_x=@position_x AND position_y=@position_y AND     position_z=@position_z AND orientation=@orientation WHERE race>=1 AND race<=11;
 
-### 
+Set the required level on an item
+
+    UPDATE `Item_template` SET requiredLevel = required level WHERE `Name` LIKE '%Name on item here%';
+
+Set minimal and maximal damage on an item
+
+    UPDATE `Item_template` SET dmg_min1 = Min DMG WHERE `Name` LIKE '%Name on item here%';
+    UPDATE `Item_template` SET dmg_max1 = Max DMG WHERE `Name` LIKE '%Name on item here%';

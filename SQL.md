@@ -1,6 +1,6 @@
 ##SQL Useful Queries:
 
-### Play sound on quest accept
+Play sound on quest accept
 
     SET @Sound :=1234;  -- Replace with desired sound ID you wish you play.
     SET @Start :=5555; -- Replace with Unique ID for end Script, set this to whatever you want.

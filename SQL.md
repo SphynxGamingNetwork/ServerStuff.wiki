@@ -55,3 +55,34 @@ LENGTH calculates the length of the string. I used it there so you can change th
 So, "Relentless " is erased and "Starter " is placed in it's place for all items with name like "Relentless Gladiator's "..
 
     UPDATE item_template SET name = CONCAT("Starter ", SUBSTRING(name, LENGTH("Relentless ")+1)) WHERE name like "Relentless Gladiator's %";
+
+This sql will update your item sets stats by specific set name.
+So if you want all wrathful items updated 15% stats more this is how, but if you want some other Set just replace wrathful.
+and if u want more % just change number 1.15 if 25% = 1.25 etc
+
+    UPDATE `Item_template` SET stat_value1 = (stat_value1 * 1.15) WHERE `Name` LIKE '%Wrathful%';
+    UPDATE `Item_template` SET stat_value2 = (stat_value2 * 1.15) WHERE `Name` LIKE '%Wrathful%';
+    UPDATE `Item_template` SET stat_value3 = (stat_value3 * 1.15) WHERE `Name` LIKE '%Wrathful%';
+    UPDATE `Item_template` SET stat_value4 = (stat_value4 * 1.15) WHERE `Name` LIKE '%Wrathful%';
+    UPDATE `Item_template` SET stat_value5 = (stat_value5 * 1.15) WHERE `Name` LIKE '%Wrathful%';
+    UPDATE `Item_template` SET stat_value6 = (stat_value6 * 1.15) WHERE `Name` LIKE '%Wrathful%';
+    UPDATE `Item_template` SET stat_value7 = (stat_value7 * 1.15) WHERE `Name` LIKE '%Wrathful%';
+    UPDATE `Item_template` SET stat_value8 = (stat_value8 * 1.15) WHERE `Name` LIKE '%Wrathful%';
+    UPDATE `Item_template` SET stat_value9 = (stat_value9 * 1.15) WHERE `Name` LIKE '%Wrathful%';
+    UPDATE `Item_template` SET stat_value10 = (stat_value10 * 1.15) WHERE `Name` LIKE '%Wrathful%';
+
+This sql will update your item sets stats by specific ID.
+So if you want all items of Id (ID) updated 15% stats more this is how, but if you want some other Set just replace wrathful.
+and if u want more % just change number 1.15 if 25% = 1.25 etc
+
+    UPDATE `Item_template` SET stat_value1 = (stat_value1 * 1.15) WHERE entry LIKE 'ID';
+    UPDATE `Item_template` SET stat_value2 = (stat_value2 * 1.15) WHERE entry LIKE 'ID';
+    UPDATE `Item_template` SET stat_value3 = (stat_value3 * 1.15) WHERE entry LIKE 'ID';
+    UPDATE `Item_template` SET stat_value4 = (stat_value4 * 1.15) WHERE entry LIKE 'ID';
+    UPDATE `Item_template` SET stat_value5 = (stat_value5 * 1.15) WHERE entry LIKE 'ID';
+    UPDATE `Item_template` SET stat_value6 = (stat_value6 * 1.15) WHERE entry LIKE 'ID';
+    UPDATE `Item_template` SET stat_value7 = (stat_value7 * 1.15) WHERE entry LIKE 'ID';
+    UPDATE `Item_template` SET stat_value8 = (stat_value8 * 1.15) WHERE entry LIKE 'ID';
+    UPDATE `Item_template` SET stat_value9 = (stat_value9 * 1.15) WHERE entry LIKE 'ID';
+    UPDATE `Item_template` SET stat_value10 = (stat_value10 * 1.15) WHERE entry LIKE 'ID';
+

@@ -162,6 +162,9 @@ Make an simple NPC
 
 Create teleport Portals
 
+    @GOB_Name := ID_Here,
+    @GOB_Name := Name_Here,
+    @GOB_Display := DisplayID_Here,
     @Event_scriptID := 33333,
     @MAP := 0,
     @X := -1825.442139,

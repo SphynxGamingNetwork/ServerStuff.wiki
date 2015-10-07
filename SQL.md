@@ -43,6 +43,30 @@ Set starting zone for all races/classes
     SET @orientation :=1234; -- Replace with Orientation.
     UPDATE `playercreateinfo` SET map=@map AND zone=@zone AND position_x=@position_x AND position_y=@position_y AND     position_z=@position_z AND orientation=@orientation WHERE race>=1 AND race<=11;
 
+Set Starting zone of Horde Races
+
+    SET
+    @MAP := 'MAP',
+    @ZONE := 'ZONE',
+    @X := 'X-Cordinate',
+    @Y := 'Y-Cordinate',
+    @Z := 'Z-Cordinate',
+    @O := 'Orientation';
+
+    UPDATE playercreateinfo SET map=@MAP, zone=@ZONE, position_X=@X, position_Y=@Y, position_Z=@Z, orientation=@O WHERE race IN(2, 5, 6, 8, 10);
+
+Set Starting zone of Alliance Races
+
+    SET
+    @MAP := 'MAP',
+    @ZONE := 'ZONE',
+    @X := 'X-Cordinate',
+    @Y := 'Y-Cordinate',
+    @Z := 'Z-Cordinate',
+    @O := 'Orientation';
+
+    UPDATE playercreateinfo SET map=@MAP, zone=@ZONE, position_X=@X, position_Y=@Y, position_Z=@Z, orientation=@O WHERE race IN(1, 3, 4, 7, 11);
+
 Set the required level on an item
 
     UPDATE `Item_template` SET requiredLevel = required level WHERE `Name` LIKE '%Name on item here%';

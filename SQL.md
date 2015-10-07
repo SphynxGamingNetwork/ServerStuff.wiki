@@ -1,5 +1,14 @@
 ##SQL Useful Queries:
 
+Default template to change an value to value of an ID OR Name
+
+    UPDATE `Database_table` SET `Table_Row` = Value  WHERE `entry` LIKE 'ID_Here';
+    UPDATE `Database_table` SET `Table_Row` = Value  WHERE `Name` LIKE '%Name_Here%';
+
+    example:
+    UPDATE `Item_template` SET dmg_min1 = 1234 WHERE `entry` LIKE 'ID_Here';
+    UPDATE `Item_template` SET dmg_min1 = 1234 WHERE `Name` LIKE '%Name_Here%';
+
 Play sound on quest accept
 
     SET @Sound :=1234;  -- Replace with desired sound ID you wish you play.
@@ -14,8 +23,8 @@ Remove the "Level 80" Mail
 
 Remove all spellcosts in trainers and remove all itemcosts in vendors.
 
-    UPDATE `npc_trainer` SET `spellcost` = 0
-    UPDATE `item_template` SET `buycost` = 0
+    UPDATE `npc_trainer` SET `spellcost` = 0;
+    UPDATE `item_template` SET `buycost` = 0;
 
 Disable a spell in a certain zone
 

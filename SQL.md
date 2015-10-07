@@ -1,6 +1,6 @@
 ##SQL Useful Queries:
 
-Default template to change an value to value of an ID OR Name
+Default template to change an value of an Table_Row of an ID OR Name
 
     UPDATE `Database_table` SET `Table_Row` = Value  WHERE `entry` LIKE 'ID_Here';
     UPDATE `Database_table` SET `Table_Row` = Value  WHERE `Name` LIKE '%Name_Here%';

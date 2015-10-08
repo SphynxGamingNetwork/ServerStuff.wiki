@@ -2,6 +2,7 @@
 
 ###Standard Quest Template
 
+    SET
     @Quest_Name := Name_Here,
     @Quest_ID := Id_Here,
     @Quest_ := _Here,

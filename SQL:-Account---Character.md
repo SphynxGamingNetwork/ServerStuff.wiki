@@ -11,7 +11,7 @@
     @realmid = -1; / -1 = All Realms /
 
     INSERT INTO account (username, sha_pass_hash, email, expansion)
-VALUES (UPPER(@username), ( SHA1(CONCAT(UPPER(@username), ':', UPPER (@password))) ), @email, @expansion);
+    VALUES (UPPER(@username), ( SHA1(CONCAT(UPPER(@username), ':', UPPER (@password))) ), @email, @expansion);
 
     INSERT INTO account_access (id, gmlevel, RealmID)
 VALUES ((SELECT id FROM account WHERE username = @username), @gmlevel, @realmid);

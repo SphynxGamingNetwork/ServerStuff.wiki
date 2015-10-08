@@ -7,9 +7,9 @@
     SET @Name :=Name Here;
     SET @Subname :=Subname Here;
     SET @NPCFLAG :=2; -- 1 is gossip / scripted npc's, 4224 is vendor
-    SET @Minlevel :=2;
-    SET @Maxlevel :=2;
-    SET @Scale :=1;
+    SET @Minlevel :=MinLevel_Here;
+    SET @Maxlevel :=MaxLevel_Here;
+    SET @Scale :=Scale_Here;
     SET @Rank :=rank_Here;
     SET @Mindmg :=damage_Here;
     SET @Maxdmg :=damage_Here;

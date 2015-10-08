@@ -2,8 +2,11 @@
 
 ###Standard Quest Template
 
-@Quest_Name := Name_Here,
-@Quest_ID := Id_Here,
+    @Quest_Name := Name_Here,
+    @Quest_ID := Id_Here,
+    @Quest_ := _Here,
+    @Quest_ := _Here,
+    @Quest_ := _Here,
 
 
 ###Play sound on quest accept

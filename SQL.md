@@ -170,3 +170,7 @@ and if u want more % just change number 1.15 if 25% = 1.25 etc
  
     INSERT INTO `gameobject_template` (`entry`, `type`, `displayId`, `name`, `size`, `data2`) VALUES (@GOB_Entry, 10, @GOB_Display, @GOB_Name, 1, @Event_scriptID);
     REPLACE INTO `event_scripts` (`id`, `command`, `datalong`, `x`, `y`, `z`, `o`) VALUES (@Event_scriptID, 6, @MAP, @X, @Y, @Z, @O);
+
+###Remove every creature that is spawned
+    
+    DELETE from creature where entry > 0;

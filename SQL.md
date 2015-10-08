@@ -125,16 +125,6 @@ and if u want more % just change number 1.15 if 25% = 1.25 etc
     UPDATE `Item_template` SET itemSet = 0 WHERE name LIKE '%%';
     UPDATE `Item_template` SET itemSet = 0 WHERE entry LIKE 'ID';
 
-###Delete Itemset from Name or ID
-
-    UPDATE `Item_template` SET itemSet = 0 WHERE name LIKE '%%';
-    UPDATE `Item_template` SET itemSet = 0 WHERE entry LIKE 'ID';
-
-###Delete Itemset from Name or ID
-
-    UPDATE `Item_template` SET itemSet = 0 WHERE name LIKE '%%';
-    UPDATE `Item_template` SET itemSet = 0 WHERE entry LIKE 'ID';
-
 ###Copy an existing DisplayID
 
     SET @myItem = '96000'; /* entry of your item */

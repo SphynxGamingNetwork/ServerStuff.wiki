@@ -18,6 +18,10 @@
     UPDATE `npc_trainer` SET `spellcost` = 0;
     UPDATE `item_template` SET `buycost` = 0;
 
+###Add custom entry for an (instance)map
+
+    INSERT INTO instance_template` VALUES ('MAPID', '', '1');
+
 ###Disable a spell in a certain zone
 
     SET @entry :=1234;  -- Replace with the Spell ID.

@@ -1,1 +1,27 @@
 ##SQL Creature Queries
+
+###Make an simple NPC
+
+    SET @Entry :=50003;
+    SET @ModelID :=27436;
+    SET @Name :=Name Here;
+    SET @Subname :=Subname Here;
+    SET @NPCFLAG :=2; -- 1 is gossip / scripted npc's, 4224 is vendor
+    SET @Minlevel :=2;
+    SET @Maxlevel :=2;
+    SET @Scale :=1;
+    SET @Rank :=rank_Here;
+    SET @Mindmg :=damage_Here;
+    SET @Maxdmg :=damage_Here;
+    SET @Health_Modifier :=Health_Here;
+    SET @Mana_Modifier :=Mana_Here;
+    SET @Armor_Modifier :=Armor_Here;
+    SET @Exp :=Exp_Here;
+    SET @Dmg_Multiplier :=Multiply_Here;
+    DELETE FROM `creature_template` WHERE `entry`=@Entry;
+    INSERT INTO `creature_template` (`entry`, `difficulty_entry_1`, `difficulty_entry_2`, `difficulty_entry_3`, `KillCredit1`, `KillCredit2`, `modelid1`, `modelid2`, `modelid3`, `modelid4`, `name`, `subname`, `IconName`, `gossip_menu_id`, `minlevel`, `maxlevel`, `exp`, `faction_A`, `faction_H`, `npcflag`, `speed_walk`, `speed_run`, `scale`, `rank`, `mindmg`, `maxdmg`, `dmgschool`, `attackpower`, `dmg_multiplier`, `baseattacktime`, `rangeattacktime`, `unit_class`, `unit_flags`, `unit_flags2`, `dynamicflags`, `family`, `trainer_type`, `trainer_spell`, `trainer_class`, `trainer_race`, `minrangedmg`, `maxrangedmg`, `rangedattackpower`, `type`, `type_flags`, `lootid`, `pickpocketloot`, `skinloot`, `resistance1`, `resistance2`, `resistance3`, `resistance4`, `resistance5`, `resistance6`, `spell1`, `spell2`, `spell3`, `spell4`, `spell5`, `spell6`, `spell7`, `spell8`, `PetSpellDataId`, `VehicleId`, `mingold`, `maxgold`, `AIName`, `MovementType`, `InhabitType`, `HoverHeight`, `Health_mod`, `Mana_mod`, `Armor_mod`, `RacialLeader`, `questItem1`, `questItem2`, `questItem3`, `questItem4`, `questItem5`, `questItem6`, `movementId`, `RegenHealth`, `mechanic_immune_mask`, `flags_extra`, `ScriptName`, `WDBVerified`) VALUES
+    (@Entry, 0, 0, 0, 0, 0, @ModelID, 0, 0, 0, @Name, @Subname, '', 0, 80, 80, 2, 35, 35, @NPCFLAG, 1, 1.14286, 1, 3, 10, 10, 0, 0, 1, 1000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, '', 0, 3, 1, 10000, 0, 100, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, '', 1);
+
+###Remove every creature that is spawned
+    
+    DELETE from creature where entry > 0;

@@ -16,6 +16,6 @@
     INSERT INTO account_access (id, gmlevel, RealmID)
 VALUES ((SELECT id FROM account WHERE username = @username), @gmlevel, @realmid);
 
-###Query title here
+###Give characters AMOUNT of money
 
-    Query here
+    UPDATE characters set gold = (gold + 'AMOUNT IN COPPER');

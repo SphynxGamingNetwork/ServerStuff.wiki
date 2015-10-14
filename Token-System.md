@@ -18,8 +18,8 @@ Offset Pieces
     belt  - 1050 tokens
     boots - 1050 tokens
     
-    Tabard - 120 tokens
-    shirt  - 120 tokens
+    Tabard - 350 tokens
+    shirt  - 350 tokens
 
 Jewellery
 

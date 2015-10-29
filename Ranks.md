@@ -29,6 +29,7 @@
 
 ###VIP
 *VIP Commands
+
     tele
     character changerace [FREE]
     character changefaction [FREE]
@@ -39,4 +40,5 @@
 
 ###Player
 *Standard commands
+
     - chat

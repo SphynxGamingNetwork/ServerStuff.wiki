@@ -25,18 +25,22 @@
 
 ###TrialGM
 *A few commands a Gamemaster has (ticket, appear, visibility, spectate, tele, revive, gps)
-    - 
+
+    .ticket list
+    .ticket onlinelist
+    .ticket viewid
+    .ticket viewname
 
 ###VIP
 
-    - .tele
-    - .character changerace [FREE]
-    - .character changefaction [FREE]
-    - .character customize [FREE]
-    - .character rename [FREE]
-    - .instance unbind all
-    - .rate x10
+    .tele
+    .character changerace [FREE]
+    .character changefaction [FREE]
+    .character customize [FREE]
+    .character rename [FREE]
+    .instance unbind all
+    .rate x10
 
 ###Player
 
-    - .chat
+    .chat
